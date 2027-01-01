@@ -74,7 +74,11 @@ Translated our Excel decision logic into an interactive web interface using Goog
 • Team Members:
 	
 • Pratibha Serena Cyrill
+
 • Navya Nair
+
 • Shravani Mule
+
 • Purvi Chhajer
+
 • Muskan 
