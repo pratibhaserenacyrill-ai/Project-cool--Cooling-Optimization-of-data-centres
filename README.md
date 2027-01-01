@@ -18,24 +18,27 @@ We are not here to defend unchecked resource use, nor to argue that AI should be
 
 The system validates and evaluates four core operating inputs—ambient temperature (°C), humidity (%), server load (%), and water stress (Low, Medium, High)—to recommend one of four cooling strategies:
 **1. Recycled Water / Water-Conscious Cooling (Highest Priority):**
-
-	• Condition: Water Stress = High
-	• Logic: Overrides all other rules whenever high regional water stress is detected, prioritizing reclaimed water or low-water alternatives to eliminate freshwater depletion.
+• Condition: Water Stress = High
+	
+• Logic: Overrides all other rules whenever high regional water stress is detected, prioritizing reclaimed water or low-water alternatives to eliminate freshwater depletion.
 	
 **2. Air Cooling:**
 
-	• Condition: Temperature ≤ 25°C, Server Load ≤ 50%, and Water Stress ≠ High
-	• Logic: Ideal for cool ambient environments and light compute workloads.
+• Condition: Temperature ≤ 25°C, Server Load ≤ 50%, and Water Stress ≠ High
+
+• Logic: Ideal for cool ambient environments and light compute workloads.
 	
 **3. Hybrid Cooling:**
 
-	• Condition: Temperature between 26°C and 35°C OR Server Load between 51% and 80% (with Water Stress ≠ High)
-	• Logic: Combines direct/indirect liquid cooling with air cooling for moderate heat and mid-tier server density.
+• Condition: Temperature between 26°C and 35°C OR Server Load between 51% and 80% (with Water Stress ≠ High)
+
+• Logic: Combines direct/indirect liquid cooling with air cooling for moderate heat and mid-tier server density.
 
 **4. Immersion Cooling:**
 
-	• Condition: Temperature > 35°C OR Server Load > 80% (with Water Stress ≠ High)
-	• Logic: Submerges high-density hardware in specialized dielectric fluid to manage extreme thermal loads efficiently.
+• Condition: Temperature > 35°C OR Server Load > 80% (with Water Stress ≠ High)
+
+• Logic: Submerges high-density hardware in specialized dielectric fluid to manage extreme thermal loads efficiently.
 
 **How We Built It**
 
@@ -70,8 +73,8 @@ Translated our Excel decision logic into an interactive web interface using Goog
 
 • Team Members:
 	
-	• Pratibha Serena Cyrill
-	• Navya Nair
-	• Shravani Mule
-	• Purvi Chhajer
-	• Muskan 
+• Pratibha Serena Cyrill
+• Navya Nair
+• Shravani Mule
+• Purvi Chhajer
+• Muskan 
